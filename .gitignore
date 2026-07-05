@@ -1,8 +1,4 @@
-__pycache__/
-*.pyc
-*.pyo
+node_modules/
 .env
-venv/
 .vscode/
-*.egg-info/
-dist/
+*.log

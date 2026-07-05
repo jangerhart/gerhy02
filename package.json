@@ -1,0 +1,14 @@
+{
+  "name": "gerhy02",
+  "version": "1.0.0",
+  "description": "Moje první Node.js aplikace",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.0"
+  },
+  "author": "Jangerhart",
+  "license": "MIT"
+}
