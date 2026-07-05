@@ -1,0 +1,29 @@
+=== JAK SE VRÁTIT K APLIKACI ===
+
+Host: gerhy02.prg1paas.t-cloud.eu
+SSH port: 22
+User: nodejs
+Password: (co jsi zadal při prvním SSH)
+
+Web: http://gerhy02.prg1paas.t-cloud.eu/
+
+=== SOUBORY ===
+
+Aplikace:  /home/jelastic/ROOT/  (index.js, package.json, node_modules/)
+Git repo:  /home/jelastic/flask-app/  (.git je zde)
+
+=== PO ZMĚNÁCH ===
+
+1. Uprav soubory v /home/jelastic/ROOT/
+2. Restart: pm2 restart gerhy02
+3. Pokud chceš commit do Gitu:
+   cp /home/jelastic/ROOT/index.js /home/jelastic/flask-app/
+   cp /home/jelastic/ROOT/package.json /home/jelastic/flask-app/
+   cd /home/jelastic/flask-app
+   git add -A
+   git commit -m "popis změny"
+   git push
+
+=== GITHUB ===
+
+Repo: https://github.com/jangerhart/gerhy02
